@@ -127,6 +127,25 @@ section{padding-block:64px}
 .exp h3{font-size:16.5px;font-weight:600;margin-top:2px}
 .exp-org{font-weight:500;font-size:14px;color:var(--accent);margin-bottom:6px}
 .exp p:last-child{font-size:14px;color:var(--muted)}
+.certs-p{color:var(--muted);margin:12px 0 0;max-width:62ch}
+.certs{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cert{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);
+  background:var(--paper);transition:border-color .2s}
+.cert:hover{border-color:var(--accent)}
+.cert>div{min-width:0}
+.cert-ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--tint);color:var(--accent-ink);display:grid;place-items:center}
+.cert-ic svg{width:21px;height:21px}
+.cert-org{margin:0;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink)}
+.cert-when{font-weight:500;letter-spacing:0;text-transform:none;color:var(--muted)}
+.cert-when::before{content:"· "}
+.cert h3{font-size:15px;font-weight:600;margin:3px 0 6px}
+.cert-link{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;color:var(--accent-ink);text-decoration:none}
+.cert-link:hover{text-decoration:underline}
+.cert-link svg{width:13px;height:13px}
+.cert-pill{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--tint);color:var(--accent-ink)}
+.cert.is-andamento{border-style:dashed}
+@media (max-width:900px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.certs{grid-template-columns:1fr}}
 @media (max-width:820px){.exps{grid-template-columns:1fr}}
 
 /* processo */
@@ -174,6 +193,7 @@ footer{padding-block:28px 40px;text-align:center;font-size:13px;color:var(--mute
       <li><a href="#habilidades"><span data-i18n="nav_skills">Habilidades</span></a></li>
       <li><a href="#projetos"><span data-i18n="nav_work">Projetos</span></a></li>
       <li><a href="#experiencia"><span data-i18n="nav_exp">Experiência</span></a></li>
+      <li><a href="#certificados"><span data-i18n="nav_certs">Certificados</span></a></li>
       <li><a href="#contato"><span data-i18n="nav_contact">Contato</span></a></li>
     </ul>
     <button class="lang" id="lang" type="button" aria-label="Mudar idioma para inglês">EN</button>
@@ -361,6 +381,59 @@ footer{padding-block:28px 40px;text-align:center;font-size:13px;color:var(--mute
   </div>
 </section>
 
+<section id="certificados">
+  <div class="wrap">
+    <h2 class="h2"><span data-i18n="certs_h">Certificados e cursos</span></h2>
+    <p class="certs-p"><span data-i18n="certs_p">Os que mais contam para desenvolvimento, dados e cloud. A lista completa está no LinkedIn.</span></p>
+    <ul class="certs">
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Google <span class="cert-when"><span data-i18n="c_gcp_w">nov/2025</span></span></p><h3>Google Cloud Computing Foundations</h3><a class="cert-link" href="https://www.credly.com/badges/e5682001-e4c4-4aae-99db-0d48633438fd" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Dynatrace <span class="cert-when"><span data-i18n="c_dyn_w">ago/2026</span></span></p><h3>Dynatrace Essentials</h3><a class="cert-link" href="https://www.credly.com/badges/cf9e57f3-b133-4944-b3d3-a8f2bae77652" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">EF SET <span class="cert-when"><span data-i18n="c_efset_w">nov/2026</span></span></p><h3><span data-i18n="c_efset_n">Inglês C1 Avançado (62/100)</span></h3><a class="cert-link" href="https://cert.efset.org/en/7PDu1B" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Ada <span class="cert-when"><span data-i18n="c_ada_w">mai/2026</span></span></p><h3><span data-i18n="c_ada_n">Trilha de Back-end em Java</span></h3><a class="cert-link" href="https://drive.google.com/file/d/12HfvGebr3MEpRN-7b6hmINZlt6SUAM7C/view" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">+praTI <span class="cert-when"><span data-i18n="c_prati_w">abr/2026</span></span></p><h3><span data-i18n="c_prati_n">Dev Full Stack + IA</span></h3></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Compass UOL <span class="cert-when"><span data-i18n="c_owasp_w">nov/2024</span></span></p><h3>OWASP Top 10</h3><a class="cert-link" href="https://ude.my/UC-76020c90-1fe9-4a09-974b-4b1530d59e96" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Compass UOL <span class="cert-when"><span data-i18n="c_vera_w">nov/2024</span></span></p><h3>Secure Coding Best Practices (Veracode)</h3><a class="cert-link" href="https://ude.my/UC-a9653262-ec29-43be-bcf9-6e0c2cd17307" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">BotCity <span class="cert-when"><span data-i18n="c_botcity_w">jan/2025</span></span></p><h3>Python Basics</h3><a class="cert-link" href="https://certificate.botcity.dev/verify/e9968d2a5744" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.5 7.5"/><path d="M8.5 14.2 7 21l5-2.5 5 2.5-1.5-6.8"/></svg></span>
+  <div><p class="cert-org">Udemy <span class="cert-when"><span data-i18n="c_aa_w">jan/2025</span></span></p><h3><span data-i18n="c_aa_n">Bots RPA com Automation Anywhere</span></h3><a class="cert-link" href="https://ude.my/UC-f1ce1107-699a-443d-be92-f87fffaaaf9d" target="_blank" rel="noopener"><span data-i18n="cert_ver">Ver credencial</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5"/></svg></a></div>
+</li>
+<li class="cert is-andamento">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5 12 4l10 4.5-10 4.5z"/><path d="M6 10.5V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></span>
+  <div><p class="cert-org">IBM · Coursera </p><h3>IBM Data Science Professional Certificate</h3><span class="cert-pill"><span data-i18n="cert_and">Em andamento</span></span></div>
+</li>
+<li class="cert is-andamento">
+  <span class="cert-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.5 12 4l10 4.5-10 4.5z"/><path d="M6 10.5V15c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></span>
+  <div><p class="cert-org">Microsoft · Coursera </p><h3>Microsoft SQL Server Professional Certificate</h3><span class="cert-pill"><span data-i18n="cert_and">Em andamento</span></span></div>
+</li>
+    </ul>
+  </div>
+</section>
+
 <section id="processo">
   <div class="wrap">
     <h2 class="h2"><span data-i18n="proc_h">Como eu trabalho</span></h2>
@@ -424,7 +497,7 @@ footer{padding-block:28px 40px;text-align:center;font-size:13px;color:var(--mute
 
 <script>
 (function(){
-  var EN = {"nav_about": "About", "nav_skills": "Skills", "nav_work": "Work", "nav_exp": "Experience", "nav_contact": "Contact", "hi": "Hi, I'm", "role": "Full-Stack Development & Automation", "lead": "I build web applications end to end and automations that take manual work off people's plates. From the database to the interface, with tests and monitoring from day one.", "cta_work": "See my work", "cta_cv": "Download CV", "about_h": "About me", "about_p1": "I graduated in Systems Analysis and Development and worked at Compass UOL, Movida and Cielo. At Cielo, investigating failures in payment systems on AWS, I learned to think like the person who keeps a system running.", "about_p2": "I bring that mindset to what I build: code that works, can be tested and tells you when something goes wrong. Bootcamps: Full Stack + AI (+praTI) and Back-end in Java (Ada). I'm currently taking IBM's Data Science and Microsoft's SQL Server professional certificates.", "skills_h": "Skills & technologies", "work_h": "Selected work", "work_all": "See all on GitHub", "exp_h": "Experience", "proc_h": "How I work", "contact_h": "Let's build something", "contact_h2": "together?", "contact_p": "I'm looking for a junior role in back-end, full-stack or automation, remote or in São Paulo.", "loc": "Mogi das Cruzes, São Paulo · Remote", "copy": "Copy", "copied": "Copied", "foot": "© 2026 Camila Satie. Built by hand, with HTML and CSS.", "repo": "Repository", "soon": "New version coming soon", "skill_git": "Git & CI", "skill_tests": "Testing", "skill_obs": "Observability", "t1": "Problem solver", "t2": "Detail oriented", "t3": "Clean, tested code", "t4": "Always learning", "t5": "Team player", "t6": "English C1", "p1_d": "Ordering platform for neighborhood restaurants, from the menu link to end-of-day cash closing. I built the order service in Java and the customer, merchant and courier screens in React.", "p1_b": "Team project", "p2_d": "Loan and fine rules in Java 21, a PostgreSQL database with analytical queries and a Python notebook that analyzes two years of loans and estimates the risk of late returns.", "p2_b": "Solo project", "p2_n": "Library System", "p3_d": "Off-screen missions for kids, with a Flask REST API and an AI assistant that suggests missions through tool calling. An adult confirms with a PIN and points become donated prizes. UNINTER outreach project.", "p3_b": "Community project", "p3_n": "Small Actions", "e1_r": "Junior Technology Development Analyst", "e1_d": "Investigated failures in payment systems on AWS through logs, metrics and root cause analysis.", "e2_r": "RPA & Analytics Intern", "e2_d": "Automations and KPIs built from data, mapping processes with business teams.", "e3_r": "RPA Developer · Scholarship Program", "e3_d": "Python bots with BotCity and Automation Anywhere in a fully remote squad.", "s1_t": "Understand", "s1_d": "The problem and who uses the solution", "s2_t": "Plan", "s2_d": "Data, API contracts and screens", "s3_t": "Build", "s3_d": "Clean code, reviewed by the team", "s4_t": "Test & ship", "s4_d": "Automated tests and CI", "s5_t": "Monitor & improve", "s5_d": "Logs, metrics and tweaks"};
+  var EN = {"nav_about": "About", "nav_skills": "Skills", "nav_work": "Work", "nav_exp": "Experience", "nav_contact": "Contact", "hi": "Hi, I'm", "role": "Full-Stack Development & Automation", "lead": "I build web applications end to end and automations that take manual work off people's plates. From the database to the interface, with tests and monitoring from day one.", "cta_work": "See my work", "cta_cv": "Download CV", "about_h": "About me", "about_p1": "I graduated in Systems Analysis and Development and worked at Compass UOL, Movida and Cielo. At Cielo, investigating failures in payment systems on AWS, I learned to think like the person who keeps a system running.", "about_p2": "I bring that mindset to what I build: code that works, can be tested and tells you when something goes wrong. Bootcamps: Full Stack + AI (+praTI) and Back-end in Java (Ada). I'm currently taking IBM's Data Science and Microsoft's SQL Server professional certificates.", "skills_h": "Skills & technologies", "work_h": "Selected work", "work_all": "See all on GitHub", "exp_h": "Experience", "proc_h": "How I work", "contact_h": "Let's build something", "contact_h2": "together?", "contact_p": "I'm looking for a junior role in back-end, full-stack or automation, remote or in São Paulo.", "loc": "Mogi das Cruzes, São Paulo · Remote", "copy": "Copy", "copied": "Copied", "foot": "© 2026 Camila Satie. Built by hand, with HTML and CSS.", "repo": "Repository", "soon": "New version coming soon", "skill_git": "Git & CI", "skill_tests": "Testing", "skill_obs": "Observability", "t1": "Problem solver", "t2": "Detail oriented", "t3": "Clean, tested code", "t4": "Always learning", "t5": "Team player", "t6": "English C1", "p1_d": "Ordering platform for neighborhood restaurants, from the menu link to end-of-day cash closing. I built the order service in Java and the customer, merchant and courier screens in React.", "p1_b": "Team project", "p2_d": "Loan and fine rules in Java 21, a PostgreSQL database with analytical queries and a Python notebook that analyzes two years of loans and estimates the risk of late returns.", "p2_b": "Solo project", "p2_n": "Library System", "p3_d": "Off-screen missions for kids, with a Flask REST API and an AI assistant that suggests missions through tool calling. An adult confirms with a PIN and points become donated prizes. UNINTER outreach project.", "p3_b": "Community project", "p3_n": "Small Actions", "e1_r": "Junior Technology Development Analyst", "e1_d": "Investigated failures in payment systems on AWS through logs, metrics and root cause analysis.", "e2_r": "RPA & Analytics Intern", "e2_d": "Automations and KPIs built from data, mapping processes with business teams.", "e3_r": "RPA Developer · Scholarship Program", "e3_d": "Python bots with BotCity and Automation Anywhere in a fully remote squad.", "s1_t": "Understand", "s1_d": "The problem and who uses the solution", "s2_t": "Plan", "s2_d": "Data, API contracts and screens", "s3_t": "Build", "s3_d": "Clean code, reviewed by the team", "s4_t": "Test & ship", "s4_d": "Automated tests and CI", "s5_t": "Monitor & improve", "s5_d": "Logs, metrics and tweaks", "c_gcp_w": "Nov 2025", "c_dyn_w": "Aug 2026", "c_efset_n": "English C1 Advanced (62/100)", "c_efset_w": "Nov 2026", "c_ada_n": "Back-end Track in Java", "c_ada_w": "May 2026", "c_prati_n": "Full Stack Developer + AI", "c_prati_w": "Apr 2026", "c_owasp_w": "Nov 2024", "c_vera_w": "Nov 2024", "c_botcity_w": "Jan 2025", "c_aa_n": "RPA Bots with Automation Anywhere", "c_aa_w": "Jan 2025", "c_ibm_w": "in progress", "c_mssql_w": "in progress", "nav_certs": "Certificates", "certs_h": "Certificates & courses", "cert_ver": "View credential", "cert_and": "In progress", "certs_p": "The ones that matter most for development, data and cloud. The full list is on LinkedIn."};
   var nodes = document.querySelectorAll('[data-i18n]');
   var PT = {};
   nodes.forEach(function(n){ PT[n.dataset.i18n] = n.textContent; });
